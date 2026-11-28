@@ -244,7 +244,8 @@
         { "name": "Sewer Museum Brussels", "lat": 50.8449, "lng": 4.3362 },
         { "name": "Foam Photography Museum", "lat": 52.3638, "lng": 4.8927 },
         { "name": "Museum Het Schip", "lat": 52.3904, "lng": 4.8747 },
-        { "name": "Anne Frank House", "lat": 52.3752, "lng": 4.8840 }
+        { "name": "Anne Frank House", "lat": 52.3752, "lng": 4.8840 },
+        { "name": "Royal Museum of the Armed Forces and Military History", "lat": 50.8414, "lng": 4.3937 }
       ]
     },
     {

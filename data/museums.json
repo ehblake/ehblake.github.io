@@ -240,7 +240,11 @@
         { "name": "Mauritshuis", "lat": 52.0801, "lng": 4.3148 },
         { "name": "Royal Museums of Fine Arts of Belgium", "lat": 50.8415, "lng": 4.3582 },
         { "name": "Magritte Museum", "lat": 50.8422, "lng": 4.3576 },
-        { "name": "KBR Museum", "lat": 50.8448, "lng": 4.3566 }
+        { "name": "KBR Museum", "lat": 50.8448, "lng": 4.3566 },
+        { "name": "Sewer Museum Brussels", "lat": 50.8449, "lng": 4.3362 },
+        { "name": "Foam Photography Museum", "lat": 52.3638, "lng": 4.8927 },
+        { "name": "Museum Het Schip", "lat": 52.3904, "lng": 4.8747 },
+        { "name": "Anne Frank House", "lat": 52.3752, "lng": 4.8840 }
       ]
     },
     {

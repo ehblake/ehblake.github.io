@@ -246,7 +246,11 @@
         { "name": "Museum Het Schip", "lat": 52.3904, "lng": 4.8747 },
         { "name": "Anne Frank House", "lat": 52.3752, "lng": 4.8840 },
         { "name": "Royal Museum of the Armed Forces and Military History", "lat": 50.8414, "lng": 4.3937 },
-        { "name": "Suriname Museum", "lat": 52.3661, "lng": 4.9279 }
+        { "name": "Suriname Museum", "lat": 52.3661, "lng": 4.9279 },
+        { "name": "London Museum Smithfield", "lat": 51.5183, "lng": -0.1040 },
+        { "name": "V&A East", "lat": 51.5420, "lng": -0.0115 },
+        { "name": "V&A Storehouse", "lat": 51.5470, "lng": -0.0224 },
+        { "name": "Design Museum London", "lat": 51.4999, "lng": -0.2003 }
       ]
     },
     {

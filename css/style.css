@@ -651,6 +651,11 @@ h1, h2, h3, h4 {
     margin: 32px 0;
 }
 
+/* Opt-out for a figure that shouldn't fill the column */
+.about-layout .interview-fig--sm {
+    width: 70%;
+}
+
 .about-credits__title {
     font-size: 0.95rem;
     font-weight: 700;
@@ -904,6 +909,11 @@ html, body {
     .about-layout .interview,
     .about-credits {
         grid-column: auto;
+    }
+
+    /* Figures stay full width on mobile, including the shrunk one */
+    .about-layout .interview-fig--sm {
+        width: 100%;
     }
 
     .about-credits {

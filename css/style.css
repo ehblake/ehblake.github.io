@@ -380,6 +380,15 @@ h1, h2, h3, h4 {
 }
 .sg-item--exp-3b img { aspect-ratio: 1 / 1; }
 
+/* Row 4: Custom designed bookshelf (3 col, square) */
+.sg-item--exp-4a {
+    grid-column: 1 / 4;
+    grid-row: 4;
+    margin-top: 40px;
+}
+.sg-item--exp-4a img { aspect-ratio: 1 / 1; height: auto; }
+.sg-item--exp-4a .sg-label { margin-bottom: 40px; }
+
 /* View all projects link */
 .view-all {
     display: inline-block;

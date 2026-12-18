@@ -709,11 +709,31 @@ h1, h2, h3, h4 {
     max-width: none;
 }
 
+/* Linked credit titles stay black and unadorned; pink on hover like the rest of the site */
+.credit__work a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.credit__work a:hover,
+.credit__work a:focus-visible {
+    color: var(--color-accent);
+}
+
 .credit__detail {
     font-size: 0.85rem;
     line-height: 1.4;
     color: var(--color-text-light);
     margin: 2px 0 0;
+    max-width: none;
+}
+
+/* Which project the piece is about, when the headline doesn't say */
+.credit__project {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #999;
+    margin: 1px 0 0;
     max-width: none;
 }
 

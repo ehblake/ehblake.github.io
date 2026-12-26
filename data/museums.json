@@ -251,7 +251,10 @@
         { "name": "London Museum Smithfield", "lat": 51.5183, "lng": -0.1040 },
         { "name": "V&A East", "lat": 51.5420, "lng": -0.0115 },
         { "name": "V&A Storehouse", "lat": 51.5470, "lng": -0.0224 },
-        { "name": "Design Museum London", "lat": 51.4999, "lng": -0.2003 }
+        { "name": "Design Museum London", "lat": 51.4999, "lng": -0.2003 },
+        { "name": "ABBA The Museum", "lat": 59.3250, "lng": 18.0966 },
+        { "name": "Moderna Museet", "lat": 59.3261, "lng": 18.0847 },
+        { "name": "Vasa Museum", "lat": 59.3280, "lng": 18.0914 }
       ]
     },
     {

@@ -129,7 +129,8 @@
         { "name": "Milwaukee Art Museum", "lat": 43.0401, "lng": -87.8974 },
         { "name": "Harley-Davidson Museum", "lat": 43.0317, "lng": -87.9165 },
         { "name": "Museum of the Rockies", "lat": 45.6588, "lng": -111.0432 },
-        { "name": "Obama Presidential Center", "lat": 41.7838, "lng": -87.5892 }
+        { "name": "Obama Presidential Center", "lat": 41.7838, "lng": -87.5892 },
+        { "name": "Fallingwater", "lat": 39.9063, "lng": -79.4680 }
       ]
     },
     {
